@@ -16,12 +16,14 @@ Identify the highest-profit, lowest-bankruptcy-risk single-business or multi-bus
 - [`docs/01-property-technical-brief.md`](docs/01-property-technical-brief.md) — Verified architectural, MEP (electrical/HVAC), land, parking, neighbor, and mortgage facts from notarized deeds and blueprints.
 - [`docs/02-founder-constraints-and-goals.md`](docs/02-founder-constraints-and-goals.md) — Locked-in founder budget, operating model, exclusions, profit targets, and risk appetite.
 - [`docs/03-evaluation-rubric.md`](docs/03-evaluation-rubric.md) — Weighted 100-point scoring rubric used to rank all candidate business models.
-- [`docs/04-agent-instructions.md`](docs/04-agent-instructions.md) — Full 4-wave `/swarm` charter, worker roster, push-hard quality gates, and adversarial debate protocol.
+- [`docs/04-agent-instructions.md`](docs/04-agent-instructions.md) — Full 5-wave combinatorial `/swarm` charter (Ground Truth → Building Blocks → Mix & Match Combos → Adversarial Debate → Executive Suite).
 - [`docs/05-founder-hypotheses.md`](docs/05-founder-hypotheses.md) — Founder ideas & outdoor hints logged as testable hypotheses (not constraints) with mandatory legal/financial stress-tests.
-- [`docs/06-strategic-evaluation-matrix.md`](docs/06-strategic-evaluation-matrix.md) — *(Generated in Wave 4)* Final ranked comparison of top standalone, hybrid, and founder concepts.
-- [`docs/07-executive-business-plans.md`](docs/07-executive-business-plans.md) — *(Generated in Wave 4)* Full executive-ready business plans for the Top 3 Winners (CapEx, shift/days-off staffing, categorized OpEx & profit, and month-by-month calendar from Jan 2027).
+- [`docs/06-research-graveyard-and-shortlist.md`](docs/06-research-graveyard-and-shortlist.md) — *(Generated in Wave 5)* Full audit trail of ALL 35–45+ businesses and 20–25+ combinations tested (nothing thrown away: shortlisted, clashed, and rejected with reasons).
+- [`docs/07-top-5-comparison-and-winner.md`](docs/07-top-5-comparison-and-winner.md) — *(Generated in Wave 5)* Deep scored comparison of the Top 5 Finalists and the #1 Recommended Winner.
+- [`docs/08-winner-business-development-plan.md`](docs/08-winner-business-development-plan.md) — *(Generated in Wave 5)* Full executive Business Development Plan for the #1 Winner (CapEx, shift/days-off staffing, categorized OpEx & profit, month-by-month 2027 plan, and 2028–2029 growth roadmap).
 
 ### Multi-Agent `/swarm` Research (`research/`)
 - **Wave 1 (Ground Truth)**: `01-market-malinova-dolina.md`, `02-regulatory-feasibility.md`, `03-sofia-cost-benchmarks.md`
-- **Wave 2 (25–30+ Modeled Concepts)**: `04-founder-hypotheses-eval.md`, `05-medical-wellness-concepts.md`, `06-commerce-service-concepts.md`, `07-hybrids-anchor-engine.md`, `08-hybrids-synergistic.md`
-- **Wave 3 (Adversarial Stress-Test & Debate)**: `09-financial-stress-test.md`, `10-devils-advocate-critique.md`
+- **Wave 2 (35–45+ Building Blocks)**: `04-blocks-founder-lifestyle.md`, `05-blocks-health-wellness.md`, `06-blocks-commerce-food-pet.md`, `07-blocks-b2b-wildcards.md`
+- **Wave 3 (20–25+ Combinations & Standalones)**: `08-combos-anchor-engine.md`, `09-combos-synergy-ecosystems.md`, `10-standalone-champions.md`
+- **Wave 4 (Adversarial Stress-Test & Board Debate)**: `11-financial-stress-test.md`, `12-devils-advocate-critique.md`
