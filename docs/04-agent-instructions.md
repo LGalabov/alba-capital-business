@@ -17,8 +17,12 @@ Every worker in the swarm MUST obey these rules:
    - `docs/02-founder-constraints-and-goals.md`
    - `docs/03-evaluation-rubric.md`
    - `docs/05-founder-hypotheses.md`
-2. **Verify Real 2026–2027 Sofia Numbers via Web Search**:
-   - Search in **both Bulgarian and English** and cite real Sofia 2026–2027 figures in **EUR (€)** (Bulgaria adopted the Euro on Jan 1, 2026).
+2. **Deep Internet & Legislation Research Mandate (ZERO Lazy Hedging)**:
+   - **NEVER say "we don't know", "this needs further research", or "consult a lawyer/broker" as an excuse to stop digging.** Your entire job is to **go find out** using `google_search` and `browse` across real Bulgarian and English sources:
+     - **Bulgarian Legislation & Official Portals**: `lex.bg` (`ЗУТ`, `ЗУЕС`, `ЗДДС`, `ЗЗЖ`, `ЗБР`, `Наредба № РД-02-20-2` parking norms, `Наредба № 6` noise, `Наредба № 1` playgrounds), `nag.sofia.bg` / `sofia.bg`, `rzi-sofia.bg`, `bfsa.egov.bg` (`БАБХ`), `mh.government.bg`, `bda.bg` (`ИАЛ`), `nra.bg` (`НАП`). Cite exact articles and ordinances!
+     - **Real Sofia Market & Competitor Data**: Live Sofia competitor websites & price lists (dental, aesthetics, pilates, vet, kids' party centers, salons, bakeries, BoxNow/Econt/Speedy), Sofia commercial rent listings (`imot.bg`, `imoti.net`), Sofia salaries (`jobs.bg`, `zaplatomer.bg`), and real Sofia fit-out/equipment vendor quotes.
+   - Cite real Sofia 2026–2027 figures in **EUR (€)** (Bulgaria adopted the Euro on Jan 1, 2026).
+   - Where an exact private number isn't public, **triangulate from 2–3 real market comparables and make a bold, transparent, educated decision** — explicitly state your reasoning and move forward decisively.
    - Include **~19% employer social security (`осигуровки`)** on top of gross wages, **10% corporate tax**, **€3,000/mo Fibank mortgage**, and **20% non-recoverable input VAT** on CapEx for VAT-exempt sectors unless mitigated via PropCo/OpCo structure.
 3. **Respect Every Hard Physical & Financial Constraint**:
    - Indoor net: **384.73 m²** (`271.44 m²` column-light hall with 4 columns + 3-sided glass + multiple entrances; `~113 m²` BOH).
