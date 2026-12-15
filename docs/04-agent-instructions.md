@@ -49,6 +49,10 @@ Every worker in the swarm MUST obey these rules:
    - **E. Full Multi-Year Business Development Calendar**: Month-by-month from **Jan 2027 → Dec 2027** (zoning, permits, anchor deals, fit-out, pre-launch marketing, hiring/training, soft launch, grand opening, ramp) + **H1 2028 → H2 2028 → 2029** growth & scaling milestones.
 7. **Coordinator Quality Enforcement**:
    - Reject and bounce back any worker report that hand-waves costs, omits days-off replacement staffing, forgets parking/5-apartments checks, or discards rejected ideas without logging why they failed.
+8. **Mandatory Persistence & Archival (Git + Google Drive — Zero Lost Work)**:
+   - **Every single interim research report (`research/01`–`12`), debate transcript/summary, and final executive document (`docs/06`–`08`) MUST be persisted — NEVER delete or overwrite valuable interim research.**
+   - **Git Checkpoints**: The Coordinator MUST `git add` and `git commit` after **every single Wave** (`Wave 1`, `Wave 2`, `Wave 3`, `Wave 4`, `Wave 5`) and `git push origin main` at the end of the run (or after each wave) so zero compute/research is ever lost if a session restarts.
+   - **Google Drive Archival**: At the end of Wave 5, the Coordinator MUST create a dedicated subfolder named **`00_Strategy_Research_2026-12`** inside the project's Google Drive folder (`Алба Капитал ООД (Alba Capital Ltd.)/`, folder ID `1uKmmOH6gSVc6lzmM4x26SkrM-XRlrq55`) using the `gdrive` CLI, and upload all final executive documents (`docs/06`, `docs/07`, `docs/08`, plus `README.md`) and a `research/` subfolder containing all major interim reports (`research/01`–`12`).
 
 ---
 
